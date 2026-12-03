@@ -1,0 +1,23 @@
+Humanize writing 1.0.0, prepared 2026-12-04 at the user's request.
+
+Adapted from Humanizer 4.0.0 by Siqi Chen (blader/humanizer), MIT licensed:
+https://github.com/blader/humanizer
+https://github.com/blader/humanizer/blob/a32f24407364c74c812b43c15926d638bee1e072/SKILL.md
+Copyright (c) 2025 Siqi Chen. The full MIT notice is retained in LICENSE.
+
+Also adapts observations by Wikipedia contributors, including contributors to
+WikiProject AI Cleanup, under CC BY-SA 4.0:
+https://en.wikipedia.org/w/index.php?title=Wikipedia:Signs_of_AI_writing&oldid=1389425302
+Contributor history:
+https://en.wikipedia.org/w/index.php?title=Wikipedia:Signs_of_AI_writing&action=history
+Style supplement:
+https://en.wikipedia.org/wiki/Wikipedia:Signs_of_AI_writing/Style
+Style contributor history:
+https://en.wikipedia.org/w/index.php?title=Wikipedia:Signs_of_AI_writing/Style&action=history
+License: https://creativecommons.org/licenses/by-sa/4.0/
+
+Changes include rewritten instructions and examples, contextual treatment of
+punctuation and vocabulary, added evidence checks, broader genre support, and
+an output workflow that preserves voice and factual meaning. The combined prose
+adaptation is distributed under CC BY-SA 4.0. Source material retains its notices.
+No source author or organization endorses this adaptation.

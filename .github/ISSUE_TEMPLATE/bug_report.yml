@@ -1,0 +1,26 @@
+name: Report a problem
+description: Report a misleading instruction, lost meaning, or packaging problem.
+title: "[Bug] "
+body:
+  - type: markdown
+    attributes:
+      value: Use a short synthetic or redacted example. Do not include private documents or credentials.
+  - type: textarea
+    id: problem
+    attributes:
+      label: What happened?
+      description: Include the relevant instruction, passage, or error and the host agent if relevant.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What should happen?
+      description: Explain the expected result and any meaning that must be preserved.
+    validations:
+      required: true
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: Reproduction
+      description: Provide the smallest example or installation steps that show the problem.

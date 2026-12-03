@@ -1,0 +1,30 @@
+name: Suggest a pattern or improvement
+description: Propose a contextual editing rule with a useful example and counterexample.
+title: "[Pattern] "
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: Observable writing problem
+      description: Explain the reader impact. Avoid claims of authorship based on style alone.
+    validations:
+      required: true
+  - type: textarea
+    id: example
+    attributes:
+      label: Example and proposed repair
+      description: Use synthetic or openly licensed text and preserve all factual meaning.
+    validations:
+      required: true
+  - type: textarea
+    id: counterexample
+    attributes:
+      label: When should this construction stay?
+      description: Include a legitimate use and any genre or language limits.
+    validations:
+      required: true
+  - type: textarea
+    id: sources
+    attributes:
+      label: Sources and licensing
+      description: Link any evidence and identify third-party text and its license.

@@ -1,0 +1,6 @@
+interface:
+  display_name: "Humanize writing"
+  short_description: "Natural, specific prose that keeps your voice and facts"
+  default_prompt: "Use $humanize-writing to improve this prose while preserving my voice, facts, and intended meaning."
+policy:
+  allow_implicit_invocation: true
